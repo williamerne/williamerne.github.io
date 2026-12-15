@@ -32,6 +32,8 @@
   .cols h2 { margin-bottom:18px; }
   dt { font-weight:650; }
   dd { margin:0 0 16px; color:var(--soft); }
+  .about { border-top:1px solid var(--line); }
+  .about p { max-width:680px; margin-top:16px; }
   footer { padding:32px 0 48px; color:var(--soft); font-size:.95rem; }
   @media (max-width:680px) {
     header { padding:52px 0 44px; }
@@ -49,6 +51,7 @@
     <p>I'm a Business Analytics master's student at Miami University. I use Python, machine learning and optimization to answer business questions.</p>
     <nav aria-label="Profile links">
       <a href="#projects">Projects</a>
+      <a href="#about">About</a>
       <a href="https://github.com/williamerne">GitHub</a>
       <a href="https://www.linkedin.com/in/williamerne">LinkedIn</a>
     </nav>
@@ -61,7 +64,7 @@
       <h2>Projects</h2>
 
       <article class="project">
-        <div class="figure"><strong>64.5%</strong><span>of defaults caught, at 33.1% precision</span></div>
+        <div class="figure"><strong>1.7x</strong><span>the average default rate among loans the model flagged</span></div>
         <div>
           <h3>Predicting loan defaults</h3>
           <p>Can a lender spot risky loans before issuing them? We compared seven model families on about 316,000 consumer loans. XGBoost performed best, and logistic regression came within 0.006 F1 while being easier to explain.</p>
@@ -102,6 +105,15 @@
     </div>
   </section>
 
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About me</h2>
+      <p>I'm a business analytics student at Miami University, completing a BS in Sport Leadership and Management and an MS in Business Analytics through a combined program. I work in Python, SQL, MongoDB and R, and I use Power BI and Tableau to visualize data.</p>
+      <p>My projects apply machine learning, predictive modeling and optimization to real problems, from flagging risky loans to predicting customer churn. I also run Erne Collectibles, an online business where data-driven marketing helped grow revenue 140% year over year.</p>
+      <p>In 2026, I completed a corporate partnerships internship with FC Cincinnati. On campus, I've served as vice president and marketing director of the club water polo team. I'm graduating Magna Cum Laude and have made the Dean's List once and the President's List four times.</p>
+    </div>
+  </section>
+
   <section class="band">
     <div class="wrap cols">
       <div>
@@ -123,7 +135,7 @@
           <dt>Analysis and modeling</dt>
           <dd>Python, R, pandas, NumPy, scikit-learn, XGBoost, Gurobi</dd>
           <dt>Data</dt>
-          <dd>SQL, MongoDB, APIs</dd>
+          <dd>SQL, MongoDB, APIs, web scraping</dd>
           <dt>Visualization</dt>
           <dd>Power BI, Tableau, Matplotlib, Seaborn</dd>
           <dt>Workflow</dt>
